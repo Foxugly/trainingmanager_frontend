@@ -26,7 +26,7 @@
     "@openng/optimus-ui": "^2.2.1",
     "@openng/optimus-ui-themes": "^2.2.1",
     "@sentry/angular": "^11.25.0",
-    "chart.js": "^4.6.2",
+    "chart.js": "^4.6.3",
     "qrcode": "^1.5.4",
     "quill": "^2.0.3",
     "rxjs": "~7.8.2",
