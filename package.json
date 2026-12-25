@@ -36,7 +36,7 @@
     "@angular/build": "^22.3.2",
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.3",
-    "@openapitools/openapi-generator-cli": "^2.44.1",
+    "@openapitools/openapi-generator-cli": "^2.45.0",
     "@playwright/test": "^1.66.0",
     "@sentry/cli": "4.9.0",
     "@types/qrcode": "^1.5.6",
